@@ -16,8 +16,8 @@ Here are some ideas to get you started:
 -->
 
 ### About Me
-🧑🏻‍💻 I'm a Full-Stack Developer and Data Analyst. I have a passion for connecting people through tech and advocating for user privacy.
+🧑🏻‍💻 Product Manager & Data Analyst | Passionate about tech, innovation, and bridging the gap between business and engineering.
 
 ### What I do for fun:
-👾 I enjoy cooking, gardening, and running! I'm an avid PlayStation gamer.
-🎮 Currently playing: God of War Ragnarök and NBA 2K24
+☕ Coffee aficionado
+🎮 Currently playing: God of War Ragnarök & NBA 2K25.
