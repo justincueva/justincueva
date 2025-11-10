@@ -20,4 +20,4 @@ Here are some ideas to get you started:
 
 ### What I do for fun:
 ☕ Coffee aficionado
-🎮 Currently playing: Red Dead Redemption 2 & NBA 2K25.
+🎮 Currently playing: Red Dead Redemption 2 & NBA 2K26.
