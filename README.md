@@ -1,23 +1,13 @@
-### Hi there 👋 I'm Justin!
-
-<!--
-**justincueva/justincueva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```python
+print("Hi there 👋 I'm Justin!")
+```
 
 ### About Me
-🧑🏻‍💻 Product Manager & Data Analyst | Passionate about tech, innovation, and bridging the gap between business and engineering.
+🤖 Robotics & Generative AI | prev. @ Cisco Systems, Inc.
+Passionate about tech, innovation, and bridging the gap between business and engineering.
 
-### What I do for fun:
-☕ Coffee aficionado
-🎮 Currently playing: Red Dead Redemption 2 & NBA 2K26.
+### Off the Clock:
+💻 Tech
+☕ Coffee
+🏀 Basketball
+🏎️ Motorsports
